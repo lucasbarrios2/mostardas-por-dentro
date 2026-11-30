@@ -4,36 +4,36 @@
   "emissor": "TCE-RS (dados informados pelo próprio órgão)",
   "tipo": "dados-oficiais",
   "url": "https://dados.tce.rs.gov.br/dataset/licitacoes-pm-de-mostardas",
-  "consultado_em": "2026-11-29",
+  "consultado_em": "2026-11-30",
   "copia": {
     "arquivos": [
       {
         "url": "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/orgao/52400.csv.zip",
         "arquivo": "bruto/tce-rs/licitacon/licitacao-52400.csv.zip",
-        "sha256": "fcbc7248bb3664adc9de5b29ad96cdea7c2b6c2dca770955949dfb3af8e95725",
-        "bytes": 4679235,
-        "last_modified": "Mon, 23 Nov 2026 02:02:53 GMT"
+        "sha256": "63ef93b9a2c226247612128bd495e37e3bc8c8af8a5b9d350ee38ba7f326ee8f",
+        "bytes": 4666628,
+        "last_modified": "Mon, 30 Nov 2026 01:59:03 GMT"
       },
       {
         "url": "https://dados.tce.rs.gov.br/dados/licitacon/contrato/orgao/52400.csv.zip",
         "arquivo": "bruto/tce-rs/licitacon/contrato-52400.csv.zip",
-        "sha256": "ee0441074750cb308ee9644c214ccce8621d656ed1d640f2520796c19c9d527c",
-        "bytes": 1235910,
-        "last_modified": "Mon, 23 Nov 2026 01:55:39 GMT"
+        "sha256": "0aeedee5f162c79ec487f98314dfae3b8e6825479fee9b4873fe81528a103baa",
+        "bytes": 1235664,
+        "last_modified": "Mon, 30 Nov 2026 01:51:57 GMT"
       },
       {
         "url": "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/orgao/52401.csv.zip",
         "arquivo": "bruto/tce-rs/licitacon/licitacao-52401.csv.zip",
-        "sha256": "038a530ef7b6a53e6d7809e79ecaf5140b0821c370cf699324946f4b96f4afb2",
-        "bytes": 194314,
-        "last_modified": "Mon, 23 Nov 2026 02:02:54 GMT"
+        "sha256": "60cb218396bbd89064a40940626e6cc925412251b18600db72432de739e278d3",
+        "bytes": 194135,
+        "last_modified": "Mon, 30 Nov 2026 01:59:03 GMT"
       },
       {
         "url": "https://dados.tce.rs.gov.br/dados/licitacon/contrato/orgao/52401.csv.zip",
         "arquivo": "bruto/tce-rs/licitacon/contrato-52401.csv.zip",
-        "sha256": "66ecb311bf22e83606ea89a455b8b2fa3545806ff3711a5344c7af936bc324e2",
-        "bytes": 76985,
-        "last_modified": "Mon, 23 Nov 2026 01:55:40 GMT"
+        "sha256": "52dfdabcf66c24e958517670122b601a4ed7e0634ffb59f0e836162f0fc8659d",
+        "bytes": 77076,
+        "last_modified": "Mon, 30 Nov 2026 01:51:57 GMT"
       }
     ]
   }
